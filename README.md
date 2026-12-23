@@ -2,7 +2,7 @@
 
 **A Hebrew-first personal finance app with an AI assistant that actually understands your money.**
 
-[**Live demo**](https://plux-theta.vercel.app) — click **"היכנס כדמו"** ("Enter as demo") on the home screen. No sign-up, no email, no password: one click drops you into a real account seeded with four months of realistic synthetic data.
+Demo: the live version is currently offline to save hosting costs. See the walkthrough below.
 
 [![Next.js](https://img.shields.io/badge/Next.js-16.3-black)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6)](https://www.typescriptlang.org/)
